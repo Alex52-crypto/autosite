@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2021,
+    "price": 2850000,
+    "mileage": 42000,
+    "isNew": false,
+    "discountPrice": null,
+    "features": [
+      "климат-контроль",
+      "камера заднего вида",
+      "подогрев сидений"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 2.5,
+      "power": 181
+    }
+  },
+  {
+    "id": 2,
+    "brand": "Kia",
+    "model": "Rio",
+    "year": 2023,
+    "price": 1650000,
+    "mileage": 15000,
+    "isNew": false,
+    "discountPrice": 1590000,
+    "features": [
+      "Bluetooth",
+      "кондиционер",
+      "парктроник"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 1.6,
+      "power": 123
+    }
+  },
+  {
+    "id": 3,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2024,
+    "price": 9800000,
+    "mileage": 0,
+    "isNew": true,
+    "discountPrice": null,
+    "features": [
+      "панорамная крыша",
+      "адаптивный круиз-контроль",
+      "кожаный салон",
+      "проекция на лобовое стекло"
+    ],
+    "engine": {
+      "type": "дизель",
+      "volume": 3.0,
+      "power": 249
+    }
+  },
+  {
+    "id": 4,
+    "brand": "Hyundai",
+    "model": "Solaris",
+    "year": 2019,
+    "price": 980000,
+    "mileage": 98000,
+    "isNew": false,
+    "discountPrice": 940000,
+    "features": [
+      "кондиционер",
+      "ABS"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 1.6,
+      "power": 123
+    }
+  },
+  {
+    "id": 5,
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "year": 2022,
+    "price": 3400000,
+    "mileage": 28000,
+    "isNew": false,
+    "discountPrice": null,
+    "features": [
+      "полный привод",
+      "камера 360",
+      "подогрев руля"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 2.0,
+      "power": 180
+    }
+  },
+  {
+    "id": 6,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2023,
+    "price": 4500000,
+    "mileage": 12000,
+    "isNew": false,
+    "discountPrice": null,
+    "features": [
+      "автопилот",
+      "панорамная крыша",
+      "быстрая зарядка"
+    ],
+    "engine": {
+      "type": "электро",
+      "volume": 0,
+      "power": 283
+    }
+  },
+  {
+    "id": 7,
+    "brand": "Mercedes-Benz",
+    "model": "E-Class",
+    "year": 2024,
+    "price": 8200000,
+    "mileage": 0,
+    "isNew": true,
+    "discountPrice": 7990000,
+    "features": [
+      "мультимедиа MBUX",
+      "пневмоподвеска",
+      "массаж сидений"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 2.0,
+      "power": 258
+    }
+  },
+  {
+    "id": 8,
+    "brand": "Lada",
+    "model": "Vesta",
+    "year": 2020,
+    "price": 890000,
+    "mileage": 76000,
+    "isNew": false,
+    "discountPrice": null,
+    "features": [
+      "кондиционер",
+      "электростеклоподъёмники"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 1.6,
+      "power": 106
+    }
+  },
+  {
+    "id": 9,
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2022,
+    "price": 2300000,
+    "mileage": 35000,
+    "isNew": false,
+    "discountPrice": 2220000,
+    "features": [
+      "адаптивные фары",
+      "беспроводная зарядка",
+      "круиз-контроль"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 1.4,
+      "power": 150
+    }
+  },
+  {
+    "id": 10,
+    "brand": "Mazda",
+    "model": "CX-5",
+    "year": 2021,
+    "price": 3100000,
+    "mileage": 51000,
+    "isNew": false,
+    "discountPrice": null,
+    "features": [
+      "полный привод",
+      "подогрев лобового стекла",
+      "электропривод багажника"
+    ],
+    "engine": {
+      "type": "бензин",
+      "volume": 2.5,
+      "power": 194
+    }
+  }
+]
